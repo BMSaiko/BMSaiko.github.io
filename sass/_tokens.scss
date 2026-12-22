@@ -1,0 +1,41 @@
+$font-sans: Schibsted, system-ui, sans-serif;
+$weight-regular: 400;
+$weight-bold: 800;
+
+$text-base: 1rem;
+$text-h3: 1.1rem;
+$text-h2: 1.5rem;
+$text-lead: clamp(1.25rem, 2vw, 1.75rem);
+$text-entry: clamp(1.75rem, 5vw, 4.5rem);
+$text-display: clamp(3rem, 11vw, 10rem);
+
+$leading-body: 1.5;
+$leading-entry: 1;
+$leading-display: 0.92;
+$tracking-entry: -0.03em;
+$tracking-display: -0.04em;
+
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 16px;
+$space-4: 24px;
+$space-5: 32px;
+$space-6: 48px;
+$space-7: 96px;
+$space-8: 112px;
+$space-hero: 12vh;
+
+$gutter: 4vw;
+$breakpoint-narrow: 700px;
+$columns-entry: 7fr 4fr 1fr;
+$columns-case: 3fr 8fr;
+$measure-lead: 32ch;
+$measure-body: 58ch;
+
+$rule-heavy: 3px;
+$rule-light: 1px;
+
+$fade-duration: 0.35s;
+
+$light: (bg: #ffffff, ink: #101114, muted: #55585f, accent: #1f36c7, line: #101114);
+$dark: (bg: #101114, ink: #f2f3f5, muted: #a9adb6, accent: #93a4ff, line: #f2f3f5);
