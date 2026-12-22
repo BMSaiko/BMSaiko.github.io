@@ -2,9 +2,9 @@ name = "Bruno Silva"
 email = "1221514@isep.ipp.pt"
 linkedin = "https://pt.linkedin.com/in/bruno-silva-0aa9b7253"
 github = "https://github.com/BMSaiko"
-cv = ""
 
 [pt]
+cv = "BrunoSilvaCV-PT.pdf"
 projects_summary = "Projetos de Bruno Silva: aplicações web, ferramentas e trabalhos académicos."
 hero_title = "Bruno Silva faz software."
 hero_lead = "Estudante de Engenharia Informática no ISEP. Do assembly ao produto web, com testes e documentação."
@@ -12,6 +12,7 @@ about = "Estudante de Engenharia Informática no ISEP, depois de um curso profis
 services = []
 
 [en]
+cv = "BrunoSilvaCV-EN.pdf"
 projects_summary = "Projects by Bruno Silva: web apps, tools and university work."
 hero_title = "Bruno Silva builds software."
 hero_lead = "Computer engineering student at ISEP. From assembly to web products, with tests and documentation."

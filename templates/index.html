@@ -6,7 +6,7 @@
 <p class="lead">{{ text.hero_lead }}</p>
 <p class="actions">
   <a class="button" href="{{ get_url(path="@/projects/_index.md", lang=lang) }}">{% if lang == "pt" %}Ver projetos{% else %}See projects{% endif %}</a>
-  {% if profile.cv %}<a href="{{ get_url(path=profile.cv) }}" download>{% if lang == "pt" %}Descarregar CV{% else %}Download CV{% endif %}</a>{% endif %}
+  {% if text.cv %}<a href="{{ get_url(path=text.cv) }}" download>{% if lang == "pt" %}Descarregar CV{% else %}Download CV{% endif %}</a>{% endif %}
 </p>
 <h2>{% if lang == "pt" %}Destaques{% else %}Highlights{% endif %}</h2>
 {% set projects = get_section(path="projects/_index.md", lang=lang) %}
