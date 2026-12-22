@@ -1,0 +1,17 @@
+name = "Bruno Silva"
+email = ""
+linkedin = ""
+github = "https://github.com/BMSaiko"
+cv = ""
+
+[pt]
+hero_title = "Bruno Silva faz software."
+hero_lead = "Estudante de Engenharia Informática no ISEP. Do assembly ao produto web, com testes e documentação."
+about = "Estudante de Engenharia Informática no ISEP, depois de um curso profissional e de um CTeSP em Desenvolvimento Ágil de Software."
+services = []
+
+[en]
+hero_title = "Bruno Silva builds software."
+hero_lead = "Computer engineering student at ISEP. From assembly to web products, with tests and documentation."
+about = "Computer engineering student at ISEP, after a vocational course and a higher professional course in Agile Software Development."
+services = []

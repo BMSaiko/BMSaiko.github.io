@@ -1,0 +1,23 @@
++++
+title = "kaizen-flow"
+weight = 4
+
+[extra]
+featured = true
+contribution = "Projeto pessoal de código aberto."
+year = "2026"
+stack = "Rust · GitHub Actions"
+repo = "https://github.com/BMSaiko/kaizen-flow"
++++
+
+## Problema
+Ao trabalhar com agentes de código, o contexto é reexplicado a cada tarefa, «feito» fica ao critério do agente e o custo é difícil de ver.
+
+## O meu contributo
+Projeto pessoal, de código aberto (licença MIT).
+
+## Solução
+Um binário em Rust (`kf`): histórias em 8 secções fixas, um ciclo de execução com verificações obrigatórias e passo de reflexão, e análise local de tokens e custo, sem telemetria.
+
+## Prova
+Integração contínua pública, binários publicados com soma de verificação e uma demonstração de ponta a ponta (`kf demo`).

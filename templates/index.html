@@ -1,19 +1,37 @@
-<!doctype html>
-<html lang="{{ lang }}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ config.title }}</title>
-  <meta name="description" content="{{ config.description }}">
-  <link rel="stylesheet" href="{{ get_url(path="site.css", cachebust=true) }}">
-</head>
-<body>
-  <nav>
-    {% if lang == "pt" %}<a href="{{ config.base_url }}/en/" lang="en" hreflang="en">English</a>{% else %}<a href="{{ config.base_url }}/" lang="pt" hreflang="pt">Português</a>{% endif %}
-  </nav>
-  <main>
-    <h1>{{ config.title }}</h1>
-    <p>{{ section.title }}</p>
-  </main>
-</body>
-</html>
+{% extends "base.html" %}
+{% block language %}{% set translations = section.translations %}{% include "language.html" %}{% endblock language %}
+{% block content %}
+{% set profile = load_data(path="data/profile.toml") %}
+{% set text = profile[lang] %}
+<h1>{{ text.hero_title }}</h1>
+<p class="lead">{{ text.hero_lead }}</p>
+<p class="actions">
+  <a class="button" href="{{ get_url(path="@/projects/_index.md", lang=lang) }}">{% if lang == "pt" %}Ver projetos{% else %}See projects{% endif %}</a>
+  {% if profile.cv %}<a href="{{ get_url(path=profile.cv) }}" download>{% if lang == "pt" %}Descarregar CV{% else %}Download CV{% endif %}</a>{% endif %}
+</p>
+<h2>{% if lang == "pt" %}Destaques{% else %}Highlights{% endif %}</h2>
+{% set projects = get_section(path="projects/_index.md", lang=lang) %}
+<ul class="index">
+  {% for page in projects.pages %}{% if page.extra.featured %}{% include "entry.html" %}{% endif %}{% endfor %}
+</ul>
+<div class="columns">
+  {% if text.services %}
+  <section id="services">
+    <h2>{% if lang == "pt" %}Serviços{% else %}Services{% endif %}</h2>
+    <ul>{% for service in text.services %}<li>{{ service }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <section id="about">
+    <h2>{% if lang == "pt" %}Sobre{% else %}About{% endif %}</h2>
+    <p>{{ text.about }}</p>
+  </section>
+  <section id="contact">
+    <h2>{% if lang == "pt" %}Contacto{% else %}Contact{% endif %}</h2>
+    <ul>
+      {% if profile.email %}<li><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></li>{% endif %}
+      {% if profile.github %}<li><a href="{{ profile.github }}">GitHub</a></li>{% endif %}
+      {% if profile.linkedin %}<li><a href="{{ profile.linkedin }}">LinkedIn</a></li>{% endif %}
+    </ul>
+  </section>
+</div>
+{% endblock content %}
