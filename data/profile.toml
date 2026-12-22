@@ -1,0 +1,14 @@
+name = "Bruno Silva"
+email = ""
+linkedin = ""
+github = "https://github.com/BMSaiko"
+
+[pt]
+hero_title = "Bruno Silva faz software."
+hero_lead = "Estudante de Engenharia Informática no ISEP. Do assembly ao produto web, com testes e documentação."
+services = []
+
+[en]
+hero_title = "Bruno Silva builds software."
+hero_lead = "Computer engineering student at ISEP. From assembly to web products, with tests and documentation."
+services = []
