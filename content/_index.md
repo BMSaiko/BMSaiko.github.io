@@ -1,3 +1,3 @@
 +++
-title = "Portfólio em construção"
+title = "Portfólio"
 +++

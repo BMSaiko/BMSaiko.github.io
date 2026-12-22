@@ -1,5 +1,4 @@
 {% extends "base.html" %}
-{% block language %}{% set translations = section.translations %}{% include "language.html" %}{% endblock language %}
 {% block content %}
 {% set profile = load_data(path="data/profile.toml") %}
 {% set text = profile[lang] %}
