@@ -3,25 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}{{ config.title }}{% endblock title %}</title>
-  <meta name="description" content="{{ config.description }}">
+  {% set profile = load_data(path="data/profile.toml") %}
+  {% set home = get_url(path="@/_index.md", lang=lang) %}
+  {% if page %}
+    {% set page_title = page.title ~ " · " ~ config.title %}
+    {% set summary = page.title ~ ". " ~ page.extra.contribution | default(value="") ~ " " ~ page.extra.stack %}
+    {% set translations = page.translations %}
+  {% elif section and section.path != "/" and section.path != "/en/" %}
+    {% set page_title = section.title ~ " · " ~ config.title %}
+    {% set summary = profile[lang].projects_summary %}
+    {% set translations = section.translations %}
+  {% else %}
+    {% set page_title = config.title %}
+    {% set summary = profile[lang].hero_lead %}
+    {% if section %}{% set translations = section.translations %}{% else %}{% set translations = [] %}{% endif %}
+  {% endif %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ summary }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.title }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ summary }}">
+  <meta property="og:locale" content="{% if lang == "pt" %}pt_PT{% else %}en_GB{% endif %}">
+  <meta property="og:image" content="{{ get_url(path="og.png") }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  {% if current_url %}
+  <link rel="canonical" href="{{ current_url }}">
+  <meta property="og:url" content="{{ current_url }}">
+  {% endif %}
+  {% for t in translations %}
+  <link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink }}">
+  {% if t.lang == "pt" %}<link rel="alternate" hreflang="x-default" href="{{ t.permalink }}">{% endif %}
+  {% endfor %}
+  <link rel="icon" href="{{ get_url(path="favicon.ico") }}" sizes="32x32">
+  <link rel="icon" href="{{ get_url(path="favicon.svg") }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ get_url(path="site.css", cachebust=true) }}">
+  {% block head %}{% endblock head %}
 </head>
 <body>
-  {% set home = get_url(path="@/_index.md", lang=lang) %}
   <header>
     <a class="brand" href="{{ home }}">{{ config.title }}</a>
     <nav>
       <a href="{{ get_url(path="@/projects/_index.md", lang=lang) }}">{% if lang == "pt" %}Projetos{% else %}Projects{% endif %}</a>
       <a href="{{ home }}#about">{% if lang == "pt" %}Sobre{% else %}About{% endif %}</a>
       <a href="{{ home }}#contact">{% if lang == "pt" %}Contacto{% else %}Contact{% endif %}</a>
-      {% block language %}{% endblock language %}
+      {% for t in translations %}{% if t.lang != lang %}<a href="{{ t.permalink }}" lang="{{ t.lang }}" hreflang="{{ t.lang }}">{% if t.lang == "en" %}English{% else %}Português{% endif %}</a>{% endif %}{% endfor %}
     </nav>
   </header>
   <main>
     {% block content %}{% endblock content %}
   </main>
   <footer><a href="https://github.com/BMSaiko/BMSaiko.github.io">{% if lang == "pt" %}Código do site{% else %}Site source{% endif %}</a></footer>
-  {% block scripts %}{% endblock scripts %}
 </body>
 </html>

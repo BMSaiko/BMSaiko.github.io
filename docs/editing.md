@@ -4,6 +4,7 @@
 |---|---|
 | Email, LinkedIn, GitHub | `data/profile.toml` |
 | Hero title and lead | `data/profile.toml`, under `[pt]` and `[en]` |
+| Project list description | `data/profile.toml`, `projects_summary` under `[pt]` and `[en]` |
 | Services | `data/profile.toml`, `services` under `[pt]` and `[en]`, one string per service |
 | About text | `data/profile.toml`, `about` under `[pt]` and `[en]` |
 | CV | add the file as `static/cv.pdf` and set `cv = "cv.pdf"` in `data/profile.toml` |
