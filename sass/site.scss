@@ -1,0 +1,97 @@
+@use "tokens" as *;
+
+@mixin palette($colors) {
+  @each $name, $value in $colors {
+    --#{$name}: #{$value};
+  }
+}
+
+@font-face {
+  font-family: Schibsted;
+  src: url("fonts/schibsted-grotesk-400.woff2") format("woff2");
+  font-weight: $weight-regular;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Schibsted;
+  src: url("fonts/schibsted-grotesk-800.woff2") format("woff2");
+  font-weight: $weight-bold;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  @include palette($light);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    @include palette($dark);
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  @include palette($light);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  @include palette($dark);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: $space-4 $gutter $space-7;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: $font-sans;
+  font-size: $text-base;
+  line-height: $leading-body;
+}
+
+h1 {
+  margin: $space-hero 0 $space-5;
+  font-size: $text-display;
+  font-weight: $weight-bold;
+  line-height: $leading-display;
+  letter-spacing: $tracking-display;
+}
+
+h2 {
+  margin: $space-8 0 $space-4;
+  font-size: $text-h2;
+}
+
+h3 {
+  font-size: $text-h3;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main {
+    animation: fade-in $fade-duration ease-out;
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+}
