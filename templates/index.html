@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ config.title }}</title>
+  <meta name="description" content="{{ config.description }}">
+</head>
+<body>
+  <nav>
+    {% if lang == "pt" %}<a href="{{ config.base_url }}/en/" lang="en" hreflang="en">English</a>{% else %}<a href="{{ config.base_url }}/" lang="pt" hreflang="pt">Português</a>{% endif %}
+  </nav>
+  <main>
+    <h1>{{ config.title }}</h1>
+    <p>{{ section.title }}</p>
+  </main>
+</body>
+</html>

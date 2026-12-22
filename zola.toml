@@ -1,0 +1,10 @@
+base_url = "https://bmsaiko.github.io"
+title = "Bruno Silva"
+description = "Portfólio de Bruno Silva"
+default_language = "pt"
+compile_sass = false
+build_search_index = false
+
+[languages.en]
+title = "Bruno Silva"
+description = "Bruno Silva's portfolio"
