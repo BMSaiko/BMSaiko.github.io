@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock title %}
+{% block language %}{% set translations = page.translations %}{% include "language.html" %}{% endblock language %}
+{% block content %}
+<h1 class="project">{{ page.title }}</h1>
+<p class="meta">{{ page.extra.year }} · {{ page.extra.stack }}</p>
+<article>{{ page.content | safe }}</article>
+<p class="actions">
+  {% if page.extra.repo %}<a href="{{ page.extra.repo }}">{% if lang == "pt" %}Código no GitHub{% else %}Code on GitHub{% endif %}</a>{% endif %}
+  {% if page.extra.demo %}<a href="{{ page.extra.demo }}">{% if lang == "pt" %}Demonstração{% else %}Live demo{% endif %}</a>{% endif %}
+</p>
+{% endblock content %}

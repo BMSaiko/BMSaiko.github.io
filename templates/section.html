@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ section.title }} · {{ config.title }}{% endblock title %}
+{% block language %}{% set translations = section.translations %}{% include "language.html" %}{% endblock language %}
+{% block content %}
+<h1>{{ section.title }}</h1>
+<div class="filters" id="filters" data-all="{% if lang == "pt" %}Todos{% else %}All{% endif %}"></div>
+<ul class="index">
+  {% for page in section.pages %}{% include "entry.html" %}{% endfor %}
+</ul>
+{% endblock content %}
+{% block scripts %}<script src="{{ get_url(path="filter.js", cachebust=true) }}"></script>{% endblock scripts %}

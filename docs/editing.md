@@ -5,10 +5,10 @@
 | Email, LinkedIn, GitHub | `data/profile.toml` |
 | Hero title and lead | `data/profile.toml`, under `[pt]` and `[en]` |
 | Services | `data/profile.toml`, `services` under `[pt]` and `[en]`, one string per service |
-| About text | `content/about.md` and `content/about.en.md`; remove `draft = true` to publish |
-| CV | add the file as `static/cv.pdf` |
+| About text | `data/profile.toml`, `about` under `[pt]` and `[en]` |
+| CV | add the file as `static/cv.pdf` and set `cv = "cv.pdf"` in `data/profile.toml` |
 | Projects | `content/projects/<name>.md` and `<name>.en.md` |
 
-An empty value means the item is not shown. The home page templates read these files; until those templates are built, editing them changes nothing on the live site.
+An empty value means the item is not shown. The page templates read these files.
 
 Check with `zola build`, then commit and push.

@@ -4,6 +4,7 @@ weight = 1
 
 [extra]
 featured = true
+contribution = "I built the domain, persistence and flight plan import."
 year = "2025/26"
 stack = "Java · EAPLI · JPA · ANTLR4 · C · TCP/UDP · JUnit 5"
 repo = "https://github.com/BMSaiko/aisafe-flight-control"

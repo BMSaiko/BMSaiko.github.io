@@ -4,6 +4,7 @@ weight = 3
 
 [extra]
 featured = true
+contribution = "A personal project, in my own repository."
 year = "2025"
 stack = "Next.js 15 · React 19 · TypeScript · Supabase · Stripe · PWA"
 repo = "https://github.com/BMSaiko/FoodLister"

@@ -4,6 +4,7 @@ weight = 4
 
 [extra]
 featured = true
+contribution = "Projeto pessoal de código aberto."
 year = "2026"
 stack = "Rust · GitHub Actions"
 repo = "https://github.com/BMSaiko/kaizen-flow"

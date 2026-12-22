@@ -4,6 +4,7 @@ weight = 5
 
 [extra]
 featured = true
+contribution = "Team work; my individual contribution cannot be told apart."
 year = "2023/24"
 stack = "C# · .NET 7 · ASP.NET Core · EF Core · SQL Server · xUnit · Docker · Jenkins · SonarQube"
 repo = "https://github.com/BMSaiko/biblioteca-ermesinde"

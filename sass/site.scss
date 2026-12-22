@@ -95,3 +95,137 @@ a:focus-visible {
     }
   }
 }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: $space-2 $space-5;
+}
+
+header nav,
+.actions,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: $space-2 $space-4;
+}
+
+.brand {
+  color: var(--ink);
+  font-weight: $weight-bold;
+}
+
+h1 {
+  overflow-wrap: anywhere;
+}
+
+h1.project {
+  font-size: $text-entry;
+  line-height: $leading-entry;
+}
+
+.lead {
+  max-width: $measure-lead;
+  font-size: $text-lead;
+}
+
+.button {
+  padding: $space-3 $space-4;
+  background: var(--accent);
+  color: var(--bg);
+  text-decoration: none;
+}
+
+.index {
+  margin: 0;
+  padding: 0;
+  border-top: $rule-heavy solid var(--line);
+  list-style: none;
+}
+
+.index a {
+  display: grid;
+  grid-template-columns: $columns-entry;
+  gap: $space-4;
+  align-items: baseline;
+  padding: $space-4 0;
+  border-bottom: $rule-light solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.index strong {
+  font-size: $text-entry;
+  line-height: $leading-entry;
+  letter-spacing: $tracking-entry;
+  overflow-wrap: anywhere;
+}
+
+.index span,
+.meta {
+  color: var(--muted);
+}
+
+.index .year {
+  text-align: right;
+}
+
+.index a:hover strong,
+.index a:focus-visible strong {
+  color: var(--accent);
+}
+
+.index [hidden] {
+  display: none;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: $space-6;
+}
+
+.columns ul {
+  padding: 0;
+  list-style: none;
+}
+
+.filters {
+  margin-bottom: $space-4;
+}
+
+.filters button {
+  padding: $space-2 $space-3;
+  border: $rule-light solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.filters button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+article {
+  max-width: $measure-body;
+  font-size: $text-lead;
+}
+
+footer {
+  margin-top: $space-8;
+}
+
+@media (max-width: $breakpoint-narrow) {
+  .index a {
+    grid-template-columns: 1fr auto;
+    gap: $space-1 $space-3;
+  }
+
+  .index strong {
+    grid-column: 1 / -1;
+  }
+}

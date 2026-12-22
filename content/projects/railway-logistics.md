@@ -4,6 +4,7 @@ weight = 2
 
 [extra]
 featured = true
+contribution = "Fiz a KD-tree das estações, o ranking de hubs e o código em assembly e C."
 year = "2025/26"
 stack = "Java · Oracle SQL · RISC-V · C · Raspberry Pi"
 repo = "https://github.com/BMSaiko/railway-logistics"
