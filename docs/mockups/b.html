@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B — Margem</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+@font-face{font-family:Literata;src:url(fonts/literata-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Literata;src:url(fonts/literata-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#f2f5f2;--ink:#16211b;--muted:#4d5a52;--accent:#17603f;--line:#bcc8bf}
+:root[data-theme=dark]{--bg:#121915;--ink:#e6ede8;--muted:#9fada4;--accent:#7fd1a5;--line:#33433a}
+body{font-family:Literata,Georgia,serif;line-height:1.65}
+header,main{max-width:1080px;margin:0 auto;padding-left:32px;padding-right:32px}
+header{display:flex;flex-wrap:wrap;gap:8px 28px;padding-top:40px}
+header nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+header>a{margin-right:auto}
+main{padding-bottom:96px}
+.row{display:grid;grid-template-columns:minmax(0,62ch) 1fr;gap:64px;align-items:start}
+.row aside{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:8px}
+h1{font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.2;font-weight:400;margin:96px 0 32px;max-width:24ch;text-wrap:balance}
+h2{font-size:1.15rem;font-weight:600;margin:88px 0 16px}
+h3{font-size:1.35rem;font-weight:600;margin:40px 0 4px}
+h3 a{text-decoration-thickness:1px;text-underline-offset:5px}
+.row h3+p{margin-top:0}
+.row aside.side{margin-top:44px}
+.case h3{font-size:1.15rem}
+@media(max-width:800px){header,main{padding-left:20px;padding-right:20px}.row{grid-template-columns:1fr;gap:0}.row aside.side{margin-top:0}h1{margin-top:56px}}
+</style>
+</head>
+<body>
+<header>
+<a href="#home">Bruno Silva</a>
+<nav><a href="#projects">Projetos</a><a href="#home">Serviços</a><a href="#home">Sobre</a><a href="#home">Contacto</a><a href="#home" lang="en">EN</a></nav>
+</header>
+<main>
+<section data-view="home">
+<h1>Chamo-me Bruno Silva. Construo software, do assembly ao produto web.</h1>
+<div class="row"><div>
+<p>Estudo Engenharia Informática no ISEP. Trabalho do assembly ao produto web, quase sempre em equipa e com Scrum.</p>
+<p><a class="btn" href="#projects">Ver projetos</a> <a href="#home">Descarregar CV</a></p>
+</div><aside><a href="https://github.com/BMSaiko">github.com/BMSaiko</a><br><span class="todo">Email e LinkedIn por confirmar.</span></aside></div>
+<h2>Trabalho escolhido</h2>
+<div class="row"><div><h3><a href="#case">Railway Logistics</a></h3><p>Organizar armazéns e uma rede ferroviária. Construí a KD-tree de estações e o ranking de hubs.</p></div><aside class="side">2025/26, equipa de 5<br>Java, Oracle, RISC-V, C</aside></div>
+<div class="row"><div><h3><a href="#case">AISafe</a></h3><p>Gerir planos de voo com uma linguagem própria. Fiz o domínio, a persistência e a importação.</p></div><aside class="side">2025/26, equipa de 5<br>Java, ANTLR, C</aside></div>
+<div class="row"><div><h3><a href="#case">FoodLister</a></h3><p>Descobrir restaurantes e partilhar listas com outras pessoas.</p></div><aside class="side">Projeto pessoal, em curso<br>Next.js, Supabase, Stripe</aside></div>
+<div class="row"><div><h3><a href="#case">kaizen-flow</a></h3><p>Dar método e verificação ao trabalho com agentes de código.</p></div><aside class="side">Projeto pessoal, em curso<br>Rust, GitHub Actions</aside></div>
+<div class="row"><div><h3><a href="#case">Biblioteca Ermesinde</a></h3><p>Uma API de biblioteca entregue com contentores, CI e análise estática.</p></div><aside class="side">2023/24, equipa<br>ASP.NET Core, Docker, Jenkins</aside></div>
+<h2>Serviços</h2><p class="todo">Por confirmar contigo.</p>
+<h2>Sobre</h2><div class="row"><div><p>Antes da licenciatura fiz um CTESP em Desenvolvimento Ágil de Software e um curso profissional.</p></div></div>
+</section>
+<section data-view="projects">
+<h1>Catorze projetos académicos e três pessoais.</h1>
+<div data-fill="rows"></div>
+</section>
+<section data-view="case">
+<h1>Railway Logistics: armazéns, comboios e uma árvore de estações.</h1>
+<div class="row"><div class="case" data-fill="case"></div><aside class="side">2025/26, Out a Jan<br>Grupo de 5, 3 sprints<br>Java, Oracle, RISC-V, C, Raspberry Pi</aside></div>
+</section>
+</main>
+<script src="shared.js"></script>
+</body>
+</html>

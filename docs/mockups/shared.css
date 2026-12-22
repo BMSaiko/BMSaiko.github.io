@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;margin-right:16px;text-decoration:none}
+.todo{color:var(--muted);border-bottom:2px dashed var(--muted);display:inline-block}
+[data-view]{display:none}
+[data-view].on{display:block}
+@media(prefers-reduced-motion:no-preference){[data-view].on{animation:in .35s ease-out}@keyframes in{from{opacity:0}}}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio: 3 variantes</title>
+<meta name="claude:search" content="Side by side comparison of three editorial minimalist portfolio website mockups. Switch between home, project list and case study, desktop or mobile width, and light or dark mode.">
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font:15px/1.5 system-ui,sans-serif;background:light-dark(#e7e8ea,#1b1c1f);color:light-dark(#111,#eee)}
+h1{font-size:1.2rem;margin:0 0 4px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0}
+fieldset{border:0;padding:0;margin:0;display:flex;gap:4px}
+button{font:inherit;padding:6px 12px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:light-dark(#111,#eee);color:light-dark(#fff,#111)}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+main.one{grid-template-columns:1fr}
+figure{margin:0;min-width:0}
+figcaption{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.frame{overflow:hidden;background:#fff;position:relative;margin:0 auto}
+iframe{border:0;transform-origin:0 0;position:absolute;top:0;left:0}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>Portfólio: escolhe A, B ou C</h1>
+<div>A é um índice tipográfico, B é um texto com notas à margem, C é um cartaz. Os links dentro de cada moldura funcionam.</div>
+<div class="bar">
+<fieldset aria-label="Ecrã" data-key="view"><button value="home">Home</button><button value="projects">Projetos</button><button value="case">Case study</button></fieldset>
+<fieldset aria-label="Largura" data-key="width"><button value="1280">Desktop</button><button value="390">Mobile</button></fieldset>
+<fieldset aria-label="Modo" data-key="theme"><button value="light">Claro</button><button value="dark">Escuro</button></fieldset>
+<fieldset aria-label="Comparar" data-key="solo"><button value="all">Lado a lado</button><button value="a">Só A</button><button value="b">Só B</button><button value="c">Só C</button></fieldset>
+</div>
+<main></main>
+<script>
+const names = { a: "A · Índice", b: "B · Margem", c: "C · Cartaz" };
+const state = { view: "home", width: "1280", theme: "light", solo: "all" };
+const main = document.querySelector("main");
+main.innerHTML = Object.entries(names).map(([k, n]) => `<figure data-v="${k}"><figcaption><b>${n}</b><a href="${k}.html">abrir sozinha</a></figcaption><div class="frame"><iframe title="${n}" src="${k}.html#home-light"></iframe></div></figure>`).join("");
+const size = () => main.querySelectorAll("figure:not([hidden])").forEach((f) => {
+  const frame = f.querySelector(".frame"), iframe = frame.firstChild, width = +state.width;
+  const scale = Math.min(1, f.clientWidth / width), height = width < 500 ? 780 : 900;
+  frame.style.width = width * scale + "px";
+  frame.style.height = height * scale + "px";
+  iframe.style.width = width + "px";
+  iframe.style.height = height + "px";
+  iframe.style.transform = `scale(${scale})`;
+});
+const apply = (reload) => {
+  document.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", state[b.parentElement.dataset.key] === b.value));
+  main.className = state.solo === "all" ? "" : "one";
+  main.querySelectorAll("figure").forEach((f) => (f.hidden = state.solo !== "all" && f.dataset.v !== state.solo));
+  if (reload) main.querySelectorAll("iframe").forEach((i, n) => (i.src = `${"abc"[n]}.html#${state.view}-${state.theme}`));
+  size();
+};
+document.querySelector(".bar").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  state[b.parentElement.dataset.key] = b.value;
+  apply(["view", "theme"].includes(b.parentElement.dataset.key));
+});
+addEventListener("resize", size);
+apply(false);
+</script>
+</body>
+</html>
