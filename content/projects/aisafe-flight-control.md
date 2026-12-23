@@ -23,4 +23,4 @@ Gerir tráfego aéreo e planos de voo: um back office, uma linguagem própria pa
 Aplicação Java modular em DDD sobre a framework EAPLI, uma gramática ANTLR4 para a DSL, um simulador em C com processos, threads e memória partilhada, e servidores TCP/UDP.
 
 ## Prova
-Código, gramática, simulador e documentação por user story (análise, desenho e testes) no repositório.
+Código, gramática, simulador e documentação por user story (análise, desenho e testes) no repositório, com integração contínua a testar todos os módulos Java.

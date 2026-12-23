@@ -1,9 +1,9 @@
 +++
 title = "Ermesinde Library"
-weight = 5
+weight = 7
 
 [extra]
-featured = true
+featured = false
 contribution = "Team work; my individual contribution cannot be told apart."
 year = "2023/24"
 stack = "C# · .NET 7 · ASP.NET Core · EF Core · SQL Server · xUnit · Docker · Jenkins · SonarQube"
@@ -20,4 +20,4 @@ Team work. The project documentation does not allow my individual contribution t
 An ASP.NET Core REST API with Entity Framework Core, Docker Compose, a Jenkins pipeline, SonarQube static analysis and a Vagrant machine for the database.
 
 ## Proof
-xUnit and Moq tests, pipeline files and architecture documentation in the repository.
+xUnit tests on an in-memory database, pipeline files and architecture documentation in the repository.
