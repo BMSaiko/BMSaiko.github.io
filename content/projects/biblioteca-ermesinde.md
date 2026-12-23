@@ -1,9 +1,9 @@
 +++
 title = "Biblioteca Ermesinde"
-weight = 5
+weight = 7
 
 [extra]
-featured = true
+featured = false
 contribution = "Trabalho de equipa; o meu contributo individual não é distinguível."
 year = "2023/24"
 stack = "C# · .NET 7 · ASP.NET Core · EF Core · SQL Server · xUnit · Docker · Jenkins · SonarQube"
@@ -20,4 +20,4 @@ Trabalho de equipa. A documentação do projeto não permite separar o meu contr
 API REST em ASP.NET Core com Entity Framework Core, Docker Compose, pipeline Jenkins, análise estática com SonarQube e máquina Vagrant para a base de dados.
 
 ## Prova
-Testes xUnit e Moq, ficheiros da pipeline e documentação de arquitetura no repositório.
+Testes xUnit sobre base de dados em memória, ficheiros da pipeline e documentação de arquitetura no repositório.

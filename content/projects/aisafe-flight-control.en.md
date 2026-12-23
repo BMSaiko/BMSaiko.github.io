@@ -23,4 +23,4 @@ Managing air traffic and flight plans: a back office, a dedicated language to de
 A modular DDD Java application on the EAPLI framework, an ANTLR4 grammar for the DSL, a C simulator with processes, threads and shared memory, and TCP/UDP servers.
 
 ## Proof
-Code, grammar, simulator and per user story documentation (analysis, design and tests) in the repository.
+Code, grammar, simulator and per user story documentation (analysis, design and tests) in the repository, with continuous integration testing every Java module.
