@@ -4,9 +4,10 @@ weight = 7
 
 [extra]
 featured = false
-contribution = "Trabalho de equipa; o meu contributo individual não é distinguível."
+summary = "API de clientes, livros e reservas de uma biblioteca, com entrega automatizada."
 year = "2023/24"
-stack = "C# · .NET 7 · ASP.NET Core · EF Core · SQL Server · xUnit · Docker · Jenkins · SonarQube"
+stack = "C# · ASP.NET Core · EF Core · SQL Server · REST · xUnit · Docker · Jenkins · SonarQube · Vagrant"
+topics = "API · Bases de dados · DevOps · Integração contínua"
 repo = "https://github.com/BMSaiko/biblioteca-ermesinde"
 +++
 

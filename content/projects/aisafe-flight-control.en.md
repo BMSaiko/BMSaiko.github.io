@@ -6,7 +6,8 @@ weight = 1
 featured = true
 contribution = "I built the domain, persistence and flight plan import."
 year = "2025/26"
-stack = "Java · EAPLI · JPA · ANTLR4 · C · TCP/UDP · JUnit 5"
+stack = "Java · EAPLI · JPA · ANTLR · C · Maven · JUnit · TCP/UDP"
+topics = "DDD · Concurrency · Networking · Formal languages · Scrum"
 repo = "https://github.com/BMSaiko/aisafe-flight-control"
 +++
 

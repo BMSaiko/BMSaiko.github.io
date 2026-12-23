@@ -6,7 +6,8 @@ weight = 3
 featured = true
 contribution = "Projeto individual: interface, API, base de dados, testes e publicação."
 year = "2025"
-stack = "Next.js 15 · React 19 · TypeScript · Supabase · Stripe · PWA"
+stack = "TypeScript · Next.js · React · Tailwind CSS · Supabase · PostgreSQL · Stripe · Leaflet · Jest · Playwright · Storybook"
+topics = "Aplicação web · PWA · Bases de dados · Integração contínua"
 repo = "https://github.com/BMSaiko/FoodLister"
 demo = "https://food-lister.vercel.app/"
 +++

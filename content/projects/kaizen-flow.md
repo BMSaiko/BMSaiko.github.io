@@ -6,7 +6,8 @@ weight = 4
 featured = true
 contribution = "Projeto individual de código aberto: desenho, código em Rust, testes e releases."
 year = "2026"
-stack = "Rust · GitHub Actions"
+stack = "Rust · Cargo · GitHub Actions"
+topics = "Linha de comandos · Agentes de IA · Integração contínua · Código aberto"
 repo = "https://github.com/BMSaiko/kaizen-flow"
 +++
 
