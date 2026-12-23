@@ -1,6 +1,6 @@
 # Design
 
-Chosen on 2026-12-22: variant **A · Index**, a full-width typographic index. Each project entry also carries the first-person contribution sentence used in variant B, saying what the author did.
+Chosen on 2026-12-22: variant **A · Index**, a full-width typographic index. Each project entry also carries one sentence (the first-person contribution used in variant B, or a summary of the project when the contribution is not documented), then the stack and the topics.
 
 Mockups: `docs/mockups/a.html` (the two other variants are kept for reference). Tokens: `sass/_tokens.scss`, applied in `sass/site.scss`.
 
@@ -31,7 +31,8 @@ The theme follows `prefers-color-scheme`; `data-theme` on the root element overr
 ## Grid
 
 - Full width, side gutter of 4vw.
-- Index entry: `7fr 4fr 1fr` (name, summary and stack, year), 24px gap; under 700px the name takes the whole row.
+- Index entry: `7fr 4fr 1fr` (name, sentence with stack and topics, year), 24px gap; under 700px the name takes the whole row.
+- Project filters: one group for technologies and one for topics, showing tags used by at least two projects; under 700px each group is a single row that scrolls sideways.
 - Home services, about and contact: three equal columns, 48px gap; one column under 700px.
 - Case study: `3fr 8fr` (heading, text), 24px gap; one column under 700px.
 - Rules: 3px above the index, 1px between entries.

@@ -193,7 +193,14 @@ h1.project {
 }
 
 .filters {
+  gap: $space-2;
   margin-bottom: $space-4;
+}
+
+.filters::before {
+  content: attr(aria-label);
+  flex: 0 0 7rem;
+  color: var(--muted);
 }
 
 .filters button {
@@ -220,6 +227,20 @@ footer {
 }
 
 @media (max-width: $breakpoint-narrow) {
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: $space-1;
+  }
+
+  .filters::before {
+    flex-basis: auto;
+  }
+
+  .filters button {
+    flex: none;
+  }
+
   .index a {
     grid-template-columns: 1fr auto;
     gap: $space-1 $space-3;

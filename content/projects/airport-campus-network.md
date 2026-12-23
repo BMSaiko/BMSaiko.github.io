@@ -7,6 +7,7 @@ featured = true
 contribution = "Fiz o Terminal 2 e fui sprint master do Sprint 1."
 year = "2025/26"
 stack = "Cisco Packet Tracer · VLAN/STP · OSPF · DHCP · DNS · VoIP · NAT · ACL"
+topics = "Redes · Cablagem estruturada · Scrum"
 repo = "https://github.com/BMSaiko/airport-campus-network"
 +++
 

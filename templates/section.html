@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>{{ section.title }}</h1>
-<div class="filters" id="filters" data-all="{% if lang == "pt" %}Todos{% else %}All{% endif %}"></div>
+<div class="filters" role="group" aria-label="{% if lang == "pt" %}Tecnologias{% else %}Technologies{% endif %}" data-field="stack" data-all="{% if lang == "pt" %}Todos{% else %}All{% endif %}"></div>
+<div class="filters" role="group" aria-label="{% if lang == "pt" %}Temas{% else %}Topics{% endif %}" data-field="topics"></div>
 <ul class="index">
   {% for page in section.pages %}{% include "entry.html" %}{% endfor %}
 </ul>

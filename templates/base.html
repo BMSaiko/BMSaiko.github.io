@@ -7,7 +7,7 @@
   {% set home = get_url(path="@/_index.md", lang=lang) %}
   {% if page %}
     {% set page_title = page.title ~ " · " ~ config.title %}
-    {% set summary = page.title ~ ". " ~ page.extra.contribution | default(value="") ~ " " ~ page.extra.stack %}
+    {% set summary = page.title ~ ". " ~ page.extra.contribution | default(value=page.extra.summary) ~ " " ~ page.extra.stack %}
     {% set translations = page.translations %}
   {% elif section and section.path != "/" and section.path != "/en/" %}
     {% set page_title = section.title ~ " · " ~ config.title %}

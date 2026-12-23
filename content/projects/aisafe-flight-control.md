@@ -6,7 +6,8 @@ weight = 1
 featured = true
 contribution = "Fiz o domínio, a persistência e a importação de planos de voo."
 year = "2025/26"
-stack = "Java · EAPLI · JPA · ANTLR4 · C · TCP/UDP · JUnit 5"
+stack = "Java · EAPLI · JPA · ANTLR · C · Maven · JUnit · TCP/UDP"
+topics = "DDD · Concorrência · Redes · Linguagens formais · Scrum"
 repo = "https://github.com/BMSaiko/aisafe-flight-control"
 +++
 
