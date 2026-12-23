@@ -1,7 +1,7 @@
-<li data-stack="{{ page.extra.stack }} · {{ page.extra.topics }}">
+<li data-stack="{{ page.extra.stack }}" data-topics="{{ page.extra.topics }}">
   <a href="{{ page.permalink }}">
     <strong>{{ page.title }}</strong>
-    <span>{{ page.extra.contribution | default(value=page.extra.summary) }}<br>{{ page.extra.stack }}<br>{{ page.extra.topics }}</span>
+    <span>{{ page.extra.contribution | default(value=page.extra.summary) }}<br>{{ page.extra.stack | replace(from=" ·", to=" ·") }}<br>{{ page.extra.topics | replace(from=" ·", to=" ·") }}</span>
     <span class="year">{{ page.extra.year }}</span>
   </a>
 </li>
