@@ -1,6 +1,6 @@
 +++
 title = "Plataforma de propostas de estágio"
-weight = 11
+weight = 12
 
 [extra]
 featured = false

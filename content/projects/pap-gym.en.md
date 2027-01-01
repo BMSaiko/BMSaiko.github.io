@@ -1,6 +1,6 @@
 +++
 title = "Gym management"
-weight = 17
+weight = 18
 
 [extra]
 featured = false
