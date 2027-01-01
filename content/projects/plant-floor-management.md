@@ -1,6 +1,6 @@
 +++
 title = "Gestão de chão de fábrica"
-weight = 8
+weight = 9
 
 [extra]
 featured = false

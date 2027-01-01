@@ -1,6 +1,6 @@
 +++
 title = "AMD informational website"
-weight = 16
+weight = 17
 
 [extra]
 featured = false

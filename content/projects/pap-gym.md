@@ -1,6 +1,6 @@
 +++
 title = "Gestão de ginásio"
-weight = 17
+weight = 18
 
 [extra]
 featured = false

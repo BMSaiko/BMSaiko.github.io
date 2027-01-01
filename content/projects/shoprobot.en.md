@@ -1,6 +1,6 @@
 +++
 title = "ShopRobot"
-weight = 6
+weight = 7
 
 [extra]
 featured = false

@@ -1,6 +1,6 @@
 +++
 title = "Airport campus network"
-weight = 5
+weight = 6
 
 [extra]
 featured = true

@@ -1,6 +1,6 @@
 +++
 title = "Railway network game"
-weight = 9
+weight = 10
 
 [extra]
 featured = false
